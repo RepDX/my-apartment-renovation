@@ -1,0 +1,5 @@
+servico,prestador,data,valor,valor_pago,status
+Eletricista — troca do quadro de luz,Roberto Exemplo,2025-03-20,1800,1800,pago
+Encanador — pontos do banheiro,Maria Exemplo,2025-04-05,1500,750,parcial
+Retirada de entulho,Empresa Exemplo,2025-03-15,650,650,pago
+Gesseiro — forro e sancas,Paulo Exemplo,2025-05-02,2200,0,pendente

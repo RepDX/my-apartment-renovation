@@ -1,0 +1,5 @@
+descricao,responsavel,vencimento,valor,valor_pago,status
+Entrada,Carlos Exemplo,2025-03-10,3000,3000,pago
+Parcela 2 de 4,Carlos Exemplo,2025-04-10,3000,3000,pago
+Parcela 3 de 4,Carlos Exemplo,2025-05-10,3000,0,pendente
+Parcela 4 de 4 (entrega),Carlos Exemplo,2025-06-10,3000,0,pendente

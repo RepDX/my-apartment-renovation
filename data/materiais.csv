@@ -1,0 +1,7 @@
+item,loja,quantidade,unidade,data,valor,valor_pago,status
+Porcelanato 60x60 (fictício),Loja Exemplo,42,m2,2025-03-18,4200,4200,pago
+Argamassa e rejunte,Loja Exemplo,30,sacos,2025-03-18,780,780,pago
+Tintas e massa corrida,Loja Exemplo,12,latas,2025-04-22,1150,575,parcial
+Louças e metais,Loja Exemplo,1,kit,2025-05-06,2600,0,pendente
+Portas internas,Loja Exemplo,3,unidades,2025-05-12,1950,0,pendente
+Fios e disjuntores,Loja Exemplo,1,kit,2025-03-25,890,890,pago

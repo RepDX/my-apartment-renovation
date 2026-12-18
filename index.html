@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel da Reforma — dados fictícios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="banner" role="alert">
+    ⚠️ Dados fictícios de demonstração — nenhum valor real.
+    Nomes, valores e datas desta página são inventados apenas para demonstrar o painel.
+  </div>
+
+  <header class="topo">
+    <h1>Painel da Reforma</h1>
+    <p class="subtitulo">
+      Controle de uma reforma fictícia de apartamento de 75 m²:
+      andamento das etapas, parcelas do empreiteiro, prestadores e materiais.
+      Os dados vêm da planilha fictícia em <code>data/</code> (arquivos CSV).
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="resumo-titulo">
+      <h2 id="resumo-titulo">Resumo</h2>
+      <div class="cards" id="cards">
+        <p>Carregando dados fictícios…</p>
+      </div>
+      <div class="progresso-geral">
+        <div class="progresso-cabecalho">
+          <span>Andamento geral da obra</span>
+          <strong id="percentual-geral">—</strong>
+        </div>
+        <div class="barra" aria-hidden="true"><div class="barra-preenchimento" id="barra-geral"></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="categorias-titulo">
+      <h2 id="categorias-titulo">Totais por categoria</h2>
+      <div class="tabela-wrap"><table id="tabela-categorias"></table></div>
+    </section>
+
+    <section aria-labelledby="etapas-titulo">
+      <h2 id="etapas-titulo">Etapas da obra</h2>
+      <div id="etapas"></div>
+    </section>
+
+    <section aria-labelledby="empreiteiro-titulo">
+      <h2 id="empreiteiro-titulo">Parcelas do empreiteiro</h2>
+      <div class="tabela-wrap"><table id="tabela-empreiteiro"></table></div>
+    </section>
+
+    <section aria-labelledby="prestadores-titulo">
+      <h2 id="prestadores-titulo">Prestadores de serviço</h2>
+      <div class="tabela-wrap"><table id="tabela-prestadores"></table></div>
+    </section>
+
+    <section aria-labelledby="materiais-titulo">
+      <h2 id="materiais-titulo">Materiais</h2>
+      <div class="tabela-wrap"><table id="tabela-materiais"></table></div>
+    </section>
+
+    <p class="erro" id="erro" hidden></p>
+  </main>
+
+  <footer>
+    <p>⚠️ Painel de demonstração com dados 100% fictícios. Edite os CSVs em <code>data/</code> para testar com outros valores inventados.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
